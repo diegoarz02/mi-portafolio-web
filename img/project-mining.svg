@@ -9,6 +9,11 @@
       <stop offset="100%" stop-color="#fcd34d"/>
     </linearGradient>
   </defs>
+  <style>
+    .pulse{animation:pulseMin 3.2s ease-in-out infinite}
+    @keyframes pulseMin{50%{opacity:.55}}
+    @media (prefers-reduced-motion:reduce){.pulse{animation:none}}
+  </style>
   <rect width="600" height="300" fill="url(#bgMin)"/>
   <!-- Grid lines -->
   <g stroke="#a5b4fc" stroke-width="0.5" opacity="0.08">
@@ -56,7 +61,7 @@
         fill="none" stroke="#818cf8" stroke-width="1.6" stroke-dasharray="5 4" opacity="0.6"/>
   <!-- Prediction points -->
   <circle cx="300" cy="95" r="4" fill="#fcd34d"/>
-  <circle cx="300" cy="95" r="9" fill="#fcd34d" opacity="0.2"/>
+  <circle class="pulse" cx="300" cy="95" r="9" fill="#fcd34d" opacity="0.2"/>
   <circle cx="470" cy="180" r="3.5" fill="#fcd34d" opacity="0.9"/>
   <!-- 1h-ahead marker -->
   <line x1="385" y1="60" x2="385" y2="210" stroke="#fcd34d" stroke-width="0.8" stroke-dasharray="3 3" opacity="0.4"/>

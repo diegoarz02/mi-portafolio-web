@@ -2,7 +2,7 @@
    CONFIG
    ========================================== */
 const GITHUB_USER = 'diegoarz02';
-const TYPEWRITER  = ['Data Scientist', 'Machine Learning Engineer', 'AI Engineer', 'MLOps'];
+const TYPEWRITER  = ['Applied Data Scientist', 'AI Data Scientist', 'Machine Learning Engineer', 'AI Engineer', 'MLOps'];
 
 /* ==========================================
    SIDEBAR TOGGLE
@@ -90,12 +90,15 @@ async function loadGitHubRepos() {
   // Repos destacados (pinned): se muestran primero, en este orden exacto.
   const FEATURED = [
     'mining-quality-prediction',
+    'censored-gp-santa-barbara',
     'nlp-olist-sentiment-analysis',
     'transfer-learning',
+    'deteccion-depresion-endes',
     'GCI-Final-Telecom-Churn',
-    'GCI-Competition-NFL-Draft',
     'Proyecto-redes-neuronales'
   ];
+  // Repos que no se listan aquí: el agente ya figura en la grilla de proyectos y los de eventos no se muestran por nombre.
+  const HIDDEN = /hack/i;
   const featuredRank = name => {
     const i = FEATURED.findIndex(f => f.toLowerCase() === (name || '').toLowerCase());
     return i === -1 ? Infinity : i;
@@ -106,7 +109,7 @@ async function loadGitHubRepos() {
     if (!res.ok) throw new Error();
     const repos = await res.json();
     const sorted = repos
-      .filter(r => !r.fork)
+      .filter(r => !r.fork && !HIDDEN.test(`${r.name} ${r.description || ''}`))
       .sort((a, b) => {
         const ra = featuredRank(a.name), rb = featuredRank(b.name);
         if (ra !== rb) return ra - rb;                       // destacados primero

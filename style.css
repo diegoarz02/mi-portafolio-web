@@ -571,17 +571,22 @@ article.active {
    ========================================== */
 .project-list {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
 
 .project-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
   background: var(--onyx);
   border: 1px solid var(--jet);
   border-radius: 16px;
   overflow: hidden;
   transition: var(--tr);
 }
+
+.project-item:focus-within { border-color: var(--accent); }
 
 .project-item:hover {
   border-color: var(--accent);
@@ -599,7 +604,12 @@ article.active {
 
 .project-item:hover .project-img img { transform: scale(1.05); }
 
-.project-content { padding: 16px; }
+.project-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 16px;
+}
 
 .project-category {
   font-size: var(--fs-8);
@@ -613,16 +623,68 @@ article.active {
 .project-title { color: var(--white-2); font-size: var(--fs-5); font-weight: 600; margin-bottom: 8px; }
 .project-desc  { color: var(--light-gray-70); font-size: var(--fs-8); line-height: 1.6; margin-bottom: 12px; }
 
-.project-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-
-.project-tags span {
-  background: var(--eerie-black-2);
-  color: var(--light-gray);
-  border: 1px solid var(--jet);
-  border-radius: 6px;
-  padding: 2px 8px;
-  font-size: 11px;
+/* Toda la tarjeta es el enlace al repo; el botón Demo queda por encima */
+.project-link { color: inherit; }
+.project-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
 }
+
+.project-stack {
+  color: var(--accent-light);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.project-demo {
+  position: relative;
+  z-index: 2;
+  align-self: flex-start;
+  margin-top: auto;
+  color: var(--accent-light);
+  background: var(--accent-dim);
+  border: 1px solid hsla(230, 85%, 65%, 0.35);
+  border-radius: 8px;
+  padding: 4px 14px;
+  font-size: var(--fs-8);
+  font-weight: 600;
+  transition: var(--tr);
+}
+
+.project-demo:hover { background: var(--accent); color: var(--white-1); }
+
+/* ==========================================
+   PORTFOLIO — Otros proyectos
+   ========================================== */
+.other-title { color: var(--white-2); margin: 32px 0 14px; }
+
+.other-list { display: flex; flex-direction: column; gap: 10px; }
+
+.other-item {
+  background: var(--onyx);
+  border: 1px solid var(--jet);
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  transition: var(--tr);
+}
+
+.other-item:hover { border-color: var(--accent); }
+
+.other-item a {
+  color: var(--white-2);
+  font-size: var(--fs-6);
+  font-weight: 600;
+}
+
+.other-item a:hover { color: var(--accent-light); }
+.other-item span { color: var(--light-gray-70); font-size: var(--fs-8); line-height: 1.5; }
 
 /* ==========================================
    CERTIFICATES
@@ -783,6 +845,15 @@ article.active {
 /* ==========================================
    RESPONSIVE
    ========================================== */
+/* Pantallas anchas: el panel necesita más ancho para 3 tarjetas por fila */
+@media (min-width: 1100px) {
+  main { max-width: 1180px; }
+}
+
+@media (max-width: 1099px) {
+  .project-list { grid-template-columns: repeat(2, 1fr); }
+}
+
 @media (max-width: 900px) {
   main { grid-template-columns: 240px 1fr; }
 }
@@ -809,4 +880,12 @@ article.active {
 
 @media (max-width: 400px) {
   .navbar-link { padding: 6px 8px; font-size: 11px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  article.active { animation: none; }
+  .type-cursor { animation: none; }
+  .project-item:hover { transform: none; }
+  .project-item:hover .project-img img { transform: none; }
 }

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+  <defs>
+    <linearGradient id="bgAgt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+    <linearGradient id="lineAgt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pulse{animation:pulseAgt 3.2s ease-in-out infinite}
+    @keyframes pulseAgt{50%{opacity:.35}}
+    @media (prefers-reduced-motion:reduce){.pulse{animation:none}}
+  </style>
+  <rect width="600" height="300" fill="url(#bgAgt)"/>
+  <!-- Grid lines -->
+  <g stroke="#a5b4fc" stroke-width="0.5" opacity="0.08">
+    <line x1="0" y1="80" x2="600" y2="80"/>
+    <line x1="0" y1="130" x2="600" y2="130"/>
+    <line x1="0" y1="180" x2="600" y2="180"/>
+    <line x1="120" y1="20" x2="120" y2="230"/>
+    <line x1="240" y1="20" x2="240" y2="230"/>
+    <line x1="360" y1="20" x2="360" y2="230"/>
+    <line x1="480" y1="20" x2="480" y2="230"/>
+  </g>
+
+  <!-- Chat panel -->
+  <rect x="26" y="34" width="176" height="176" rx="10" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.4" opacity="0.92"/>
+  <circle cx="40" cy="50" r="3" fill="#fcd34d"/>
+  <text x="48" y="53" font-family="Inter,sans-serif" font-size="9" fill="#c7d2fe">Lucas</text>
+  <rect x="88" y="66" width="104" height="24" rx="9" fill="#3730a3" stroke="#818cf8" stroke-width="1"/>
+  <text x="140" y="82" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#e0e7ff">¿Llego a mi cobro?</text>
+  <rect x="36" y="100" width="134" height="52" rx="9" fill="#4c1d95" stroke="#a78bfa" stroke-width="1"/>
+  <g fill="#c4b5fd" opacity="0.6">
+    <rect x="46" y="110" width="96" height="5" rx="2.5"/>
+    <rect x="46" y="121" width="114" height="5" rx="2.5"/>
+    <rect x="46" y="132" width="70" height="5" rx="2.5"/>
+  </g>
+  <g class="pulse">
+    <rect x="36" y="160" width="100" height="18" rx="9" fill="rgba(74,222,128,0.14)" stroke="#4ade80" stroke-width="0.9"/>
+    <path d="M 46 169 l 4 4 l 8 -9" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="64" y="172" font-family="Inter,sans-serif" font-size="8" fill="#86efac">cifra verificada</text>
+  </g>
+  <rect x="36" y="186" width="156" height="16" rx="8" fill="#312e81" opacity="0.7"/>
+  <text x="46" y="197" font-family="Inter,sans-serif" font-size="7" fill="#a5b4fc" opacity="0.7">Escribe tu pregunta</text>
+
+  <!-- Agent graph -->
+  <g>
+    <g stroke="#a78bfa" stroke-width="1.6" opacity="0.55">
+      <line x1="315" y1="88" x2="245" y2="133"/>
+      <line x1="315" y1="88" x2="292" y2="133"/>
+      <line x1="315" y1="88" x2="339" y2="133"/>
+    </g>
+    <line x1="315" y1="88" x2="386" y2="133" stroke="#fcd34d" stroke-width="1.8" opacity="0.7"/>
+    <circle cx="315" cy="66" r="22" fill="#5b21b6" stroke="#fcd34d" stroke-width="1.6"/>
+    <text x="315" y="69" text-anchor="middle" font-family="Inter,sans-serif" font-size="7.5" fill="#fef3c7">Supervisor</text>
+    <g fill="#3730a3" stroke="#818cf8" stroke-width="1.4">
+      <circle cx="245" cy="150" r="17"/>
+      <circle cx="292" cy="150" r="17"/>
+      <circle cx="339" cy="150" r="17"/>
+    </g>
+    <circle cx="386" cy="150" r="17" fill="#4c1d95" stroke="#fcd34d" stroke-width="1.6"/>
+    <path d="M 379 150 l 5 5 l 9 -10" fill="none" stroke="#fcd34d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-family="Inter,sans-serif" font-size="7" fill="#c4b5fd" text-anchor="middle">
+      <text x="245" y="178">Pronóstico</text>
+      <text x="292" y="178">RAG</text>
+      <text x="339" y="178">BCRP</text>
+      <text x="386" y="178">Verificador</text>
+    </g>
+    <!-- mini glyphs inside nodes -->
+    <path d="M 236 156 l 6 -6 l 5 3 l 7 -9" fill="none" stroke="#fcd34d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="none" stroke="#c7d2fe" stroke-width="1.2">
+      <rect x="285" y="143" width="10" height="13" rx="1.5"/>
+      <line x1="287.5" y1="147" x2="292.5" y2="147"/>
+      <line x1="287.5" y1="151" x2="292.5" y2="151"/>
+    </g>
+    <circle cx="339" cy="150" r="6" fill="none" stroke="#c7d2fe" stroke-width="1.2"/>
+    <path d="M 333 150 h 12 M 339 144 v 12" stroke="#c7d2fe" stroke-width="0.8" opacity="0.7"/>
+  </g>
+  <!-- Cited documents -->
+  <g>
+    <path d="M 252 192 h 14 l 5 5 v 19 h -19 z" fill="#312e81" stroke="#a78bfa" stroke-width="1.1"/>
+    <path d="M 276 192 h 14 l 5 5 v 19 h -19 z" fill="#312e81" stroke="#a78bfa" stroke-width="1.1"/>
+    <text x="257" y="209" font-family="Inter,sans-serif" font-size="7" fill="#fcd34d">[1]</text>
+    <text x="281" y="209" font-family="Inter,sans-serif" font-size="7" fill="#fcd34d">[2]</text>
+    <text x="308" y="208" font-family="Inter,sans-serif" font-size="8" fill="#c4b5fd" opacity="0.75">RAG con citas</text>
+  </g>
+
+  <!-- Balance panel -->
+  <rect x="418" y="34" width="158" height="176" rx="10" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.4" opacity="0.88"/>
+  <text x="428" y="50" font-family="Inter,sans-serif" font-size="8.5" fill="#c4b5fd">Saldo hasta el cobro</text>
+  <rect x="426" y="150" width="142" height="40" fill="#f87171" opacity="0.12"/>
+  <line x1="426" y1="150" x2="568" y2="150" stroke="#f87171" stroke-width="0.9" stroke-dasharray="3 3" opacity="0.6"/>
+  <text x="432" y="182" font-family="Inter,sans-serif" font-size="8" fill="#fca5a5" opacity="0.85">en rojo</text>
+  <path d="M 430 74 C 470 84 510 106 552 124 L 552 164 C 510 140 470 108 430 90 Z" fill="#a78bfa" opacity="0.22"/>
+  <path d="M 430 82 C 470 94 510 120 552 144" fill="none" stroke="url(#lineAgt)" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="552" y1="62" x2="552" y2="196" stroke="#fcd34d" stroke-width="0.9" stroke-dasharray="3 3" opacity="0.5"/>
+  <text x="552" y="205" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" fill="#fcd34d" opacity="0.85">cobro</text>
+  <circle cx="430" cy="82" r="3.6" fill="#fcd34d"/>
+  <circle class="pulse" cx="430" cy="82" r="9" fill="#fcd34d" opacity="0.2"/>
+  <text x="440" y="66" font-family="Inter,sans-serif" font-size="7.5" fill="#c4b5fd" opacity="0.8">banda conformal</text>
+
+  <!-- Bottom bar -->
+  <rect x="0" y="246" width="600" height="54" fill="rgba(12,8,40,0.9)"/>
+  <text x="24" y="269" font-family="Inter,sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">Agente de IA para Finanzas Personales</text>
+  <text x="24" y="287" font-family="Inter,sans-serif" font-size="11" fill="#c4b5fd">LangGraph · RAG · LightGBM · FastAPI · React</text>
+</svg>

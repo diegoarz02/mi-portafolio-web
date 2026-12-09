@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Diego Araujo | Egresado de Estadística · Data Scientist · ML &amp; AI Engineer</title>
-  <meta name="description" content="Diego Araujo. Egresado de Estadística (UNMSM) · Data Scientist · ML &amp; AI Engineer · MLOps · IA Generativa">
+  <title>Diego Araujo | Egresado de Estadística · Applied Data Scientist · ML &amp; AI Engineer</title>
+  <meta name="description" content="Diego Araujo. Egresado de Estadística (UNMSM) · Applied Data Scientist · AI Data Scientist · ML &amp; AI Engineer · MLOps · IA Generativa">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_PE">
-  <meta property="og:title" content="Diego Araujo | Egresado de Estadística · Data Scientist · ML &amp; AI Engineer">
-  <meta property="og:description" content="Egresado de Estadística (UNMSM) · Data Scientist · ML &amp; AI Engineer · MLOps · IA Generativa">
+  <meta property="og:title" content="Diego Araujo | Egresado de Estadística · Applied Data Scientist · ML &amp; AI Engineer">
+  <meta property="og:description" content="Egresado de Estadística (UNMSM) · Applied Data Scientist · AI Data Scientist · ML &amp; AI Engineer · MLOps · IA Generativa">
+  <link rel="icon" href="profile.jpg" type="image/jpeg">
   <meta property="og:url" content="https://diegoarz02.github.io/mi-portafolio-web/">
   <meta property="og:image" content="https://diegoarz02.github.io/mi-portafolio-web/profile.jpg">
   <meta property="og:image:alt" content="Diego Araujo">
@@ -154,7 +155,7 @@
 
       <section class="about-text">
         <p>Soy <strong>egresado de Estadística de la UNMSM</strong> y trabajo en el <strong>CoE de Advanced Analytics del BCP</strong>, donde desarrollo soluciones de <strong>NLP, Computer Vision, Deep Learning e IA Generativa</strong> que están en producción en el banco más grande del Perú. Me gradué del programa de Data Science del <strong>Matsuo-Iwasawa Lab (University of Tokyo)</strong> y del <strong>Samsung Innovation Campus</strong> en Big Data &amp; AI.</p>
-        <p>Trabajo en el punto donde el negocio y lo técnico se cruzan: entiendo el problema detrás de los datos, diseño la solución y la llevo a producción con <strong>Python, SQL, MLflow y FastAPI</strong>. He trabajado con datos tabulares, series de tiempo, texto, imágenes y datos espaciales, y busco aplicar ciencia de datos e IA en <strong>minería, energía, hidrocarburos y banca</strong>.</p>
+        <p>Trabajo en el punto donde el negocio y lo técnico se cruzan: entiendo el problema detrás de los datos, diseño la solución y la llevo a producción con <strong>Python, SQL, MLflow y FastAPI</strong>. He trabajado con datos tabulares, series de tiempo, texto, imágenes y datos espaciales, y busco roles de <strong>Applied Data Scientist y AI Data Scientist</strong> para aplicar ciencia de datos e IA en <strong>minería, energía, hidrocarburos y banca</strong>.</p>
       </section>
 
       <div class="interests-row">
@@ -419,79 +420,84 @@
 
       <ul class="project-list">
         <li class="project-item">
-          <a href="https://flotation-quality-prediction.onrender.com/app/" target="_blank" rel="noopener">
-            <figure class="project-img">
-              <img src="img/project-mining.svg" alt="Sistema MLOps · Predicción de Calidad en Minería" loading="lazy">
-            </figure>
-            <div class="project-content">
-              <p class="project-category">MLOps · Data Science</p>
-              <h3 class="project-title">Sistema MLOps · Predicción de Calidad en Minería</h3>
-              <p class="project-desc">Sistema end-to-end que predice el % de sílice del concentrado una hora antes del laboratorio. Validación temporal sin fuga, MLflow, explicabilidad SHAP, simulación what-if y un agente de razonamiento (LangGraph) servido en una API FastAPI con interfaz web.</p>
-              <div class="project-tags">
-                <span>LightGBM</span><span>MLflow</span><span>SHAP</span><span>LangGraph</span><span>FastAPI</span>
-              </div>
-            </div>
-          </a>
+          <figure class="project-img">
+            <img src="img/project-mining.svg" alt="Planta de flotación con celdas, burbujas y curva de predicción de sílice una hora adelante" loading="lazy">
+          </figure>
+          <div class="project-content">
+            <p class="project-category">MLOps · Minería</p>
+            <h3 class="project-title"><a class="project-link" href="https://github.com/diegoarz02/mining-quality-prediction" target="_blank" rel="noopener">Predicción de Calidad en Minería</a></h3>
+            <p class="project-desc">Sistema end-to-end que predice el % de sílice del concentrado una hora antes que el laboratorio. LightGBM sobre el cambio horario con validación temporal sin fuga de datos (supera a la persistencia en MAE y R²), explicabilidad con SHAP, seguimiento en MLflow y un agente LangGraph que redacta el diagnóstico, servido con FastAPI.</p>
+            <p class="project-stack">LightGBM · MLflow · SHAP · LangGraph · FastAPI</p>
+            <a class="project-demo" href="https://flotation-quality-prediction.onrender.com/app/" target="_blank" rel="noopener" aria-label="Demo de Predicción de Calidad en Minería">Demo</a>
+          </div>
         </li>
         <li class="project-item">
-          <a href="https://github.com/diegoarz02/nlp-olist-sentiment-analysis" target="_blank" rel="noopener">
-            <figure class="project-img">
-              <img src="img/project-nlp.svg" alt="Inteligencia de Fricción en E-Commerce · Olist" loading="lazy">
-            </figure>
-            <div class="project-content">
-              <p class="project-category">NLP · Inferencia Causal</p>
-              <h3 class="project-title">Inteligencia de Fricción en E-Commerce · Olist</h3>
-              <p class="project-desc">Análisis de sentimientos sobre ~100 000 reseñas reales en portugués del marketplace Olist: NLP con ABSA validado con BERT multilingüe, inferencia causal con DoWhy (el retraso en la entrega como driver causal, OR≈2.5–3.5) y un motor preventivo de riesgo.</p>
-              <div class="project-tags">
-                <span>BERT</span><span>DoWhy</span><span>Polars</span><span>ABSA</span><span>NLP</span>
-              </div>
-            </div>
-          </a>
+          <figure class="project-img">
+            <img src="img/project-agent.svg" alt="Chat con un agente, grafo de nodos del agente, documentos con cita y gráfico de saldo hasta el cobro con banda de incertidumbre" loading="lazy">
+          </figure>
+          <div class="project-content">
+            <p class="project-category">AI Engineering · Banca</p>
+            <h3 class="project-title"><a class="project-link" href="https://github.com/diegoarz02/Agente-AI-Hackathon-2026" target="_blank" rel="noopener">Agente de IA para Finanzas Personales</a></h3>
+            <p class="project-desc">Agente que anticipa si una persona se quedará sin saldo antes de su próximo ingreso y recomienda acciones con su efecto en soles. En equipo, desarrollé el módulo analítico: segmentación con K-Prototypes y pronóstico de saldo a 30 días con LightGBM y bandas conformales. El agente LangGraph integra RAG con citas sobre fuentes oficiales (FAISS + BM25), datos en vivo del BCRP, una API FastAPI y un verificador que rechaza toda cifra sin respaldo; más de 1 000 pruebas automatizadas. Datos sintéticos.</p>
+            <p class="project-stack">LangGraph · RAG · LightGBM · FastAPI · React</p>
+          </div>
         </li>
         <li class="project-item">
-          <a href="https://github.com/diegoarz02/transfer-learning" target="_blank" rel="noopener">
-            <figure class="project-img">
-              <img src="img/project-melanoma.svg" alt="Detección de Melanoma · Transfer Learning" loading="lazy">
-            </figure>
-            <div class="project-content">
-              <p class="project-category">Deep Learning · Computer Vision</p>
-              <h3 class="project-title">Detección de Melanoma · Transfer Learning</h3>
-              <p class="project-desc">Clasificador de imágenes dermatoscópicas (benigno vs. maligno) con transfer learning sobre Inception-v3 y entrenamiento bifásico. AUC-ROC de 0.896, enfoque clínico priorizando sensibilidad e interpretabilidad con Grad-CAM.</p>
-              <div class="project-tags">
-                <span>Inception-v3</span><span>Grad-CAM</span><span>TensorFlow</span><span>Keras</span>
-              </div>
-            </div>
-          </a>
+          <figure class="project-img">
+            <img src="img/project-spatial.svg" alt="Mapa con curvas de nivel, puntos de muestreo de suelo, algunos bajo el límite de detección, y un campo de color con la probabilidad de superar el estándar ambiental" loading="lazy">
+          </figure>
+          <div class="project-content">
+            <p class="project-category">Estadística Espacial · Minería y Ambiente</p>
+            <h3 class="project-title"><a class="project-link" href="https://github.com/diegoarz02/censored-gp-santa-barbara" target="_blank" rel="noopener">Mapeo Bayesiano de Metales Pesados en Suelo</a></h3>
+            <p class="project-desc">Mapeo probabilístico de la contaminación por metales pesados alrededor de un pasivo minero histórico (Santa Bárbara, Huancavelica) con un proceso gaussiano espacial bayesiano y verosimilitud censurada por límite de detección, sobre datos de suelo de OEFA. Validación cruzada espacial por bloques, CRPS y mapas de probabilidad de superar el estándar ambiental para detectar vacíos de monitoreo.</p>
+            <p class="project-stack">PyMC · Procesos Gaussianos · Datos Censurados · ArviZ · GeoPandas</p>
+          </div>
         </li>
         <li class="project-item">
-          <a href="https://proyecto-redes-neuronales.onrender.com/" target="_blank" rel="noopener">
-            <figure class="project-img">
-              <img src="img/project-dl.svg" alt="Hub Interactivo Deep Learning · MLP vs CNN vs RNN" loading="lazy">
-            </figure>
-            <div class="project-content">
-              <p class="project-category">Deep Learning · Computer Vision</p>
-              <h3 class="project-title">Hub Interactivo Deep Learning · MLP vs CNN vs RNN</h3>
-              <p class="project-desc">API en FastAPI que sirve modelos profundos (MLP, CNN, RNN) sobre Fashion-MNIST. Lienzo web de inferencia en tiempo real con visualización de matrices de confusión y heatmaps de activación.</p>
-              <div class="project-tags">
-                <span>TensorFlow</span><span>FastAPI</span><span>Fashion-MNIST</span><span>Python</span>
-              </div>
-            </div>
-          </a>
+          <figure class="project-img">
+            <img src="img/project-nlp.svg" alt="Grafo causal de retraso de entrega a sentimiento y riesgo, con reseñas positivas y negativas" loading="lazy">
+          </figure>
+          <div class="project-content">
+            <p class="project-category">NLP · Inferencia Causal</p>
+            <h3 class="project-title"><a class="project-link" href="https://github.com/diegoarz02/nlp-olist-sentiment-analysis" target="_blank" rel="noopener">Inteligencia de Fricción · Olist E-Commerce</a></h3>
+            <p class="project-desc">Análisis de sentimientos sobre cerca de 100 000 reseñas reales en portugués del marketplace Olist: NLP con ABSA validado con BERT multilingüe, inferencia causal con DoWhy (el retraso en la entrega como causa principal, OR≈2.5–3.5) y un motor preventivo de riesgo.</p>
+            <p class="project-stack">BERT · DoWhy · Polars · ABSA · NLP</p>
+          </div>
         </li>
         <li class="project-item">
-          <a href="https://github.com/diegoarz02/GCI-Final-Telecom-Churn" target="_blank" rel="noopener">
-            <figure class="project-img">
-              <img src="img/project-churn.svg" alt="Retención de Clientes Telecom · GCI Tokyo" loading="lazy">
-            </figure>
-            <div class="project-content">
-              <p class="project-category">Data Science · University of Tokyo</p>
-              <h3 class="project-title">Retención de Clientes Telecom · GCI Tokyo</h3>
-              <p class="project-desc">Proyecto final del programa GCI del Matsuo-Iwasawa Lab (University of Tokyo): de datos crudos a una propuesta de negocio con impacto cuantificado. EDA, XGBoost, SHAP y un modelo de ROI transparente; ~79% de churn capturado en el decil de mayor riesgo.</p>
-              <div class="project-tags">
-                <span>XGBoost</span><span>SHAP</span><span>ROI Model</span><span>Python</span>
-              </div>
-            </div>
-          </a>
+          <figure class="project-img">
+            <img src="img/project-melanoma.svg" alt="Lente dermatoscópica con mapa de calor Grad-CAM y barras de clasificación benigno y maligno" loading="lazy">
+          </figure>
+          <div class="project-content">
+            <p class="project-category">Deep Learning · Computer Vision</p>
+            <h3 class="project-title"><a class="project-link" href="https://github.com/diegoarz02/transfer-learning" target="_blank" rel="noopener">Detección de Melanoma · Transfer Learning</a></h3>
+            <p class="project-desc">Clasificador de imágenes dermatoscópicas (benigno vs. maligno) con transfer learning sobre Inception-v3 y entrenamiento bifásico. AUC-ROC de 0.896, enfoque clínico que prioriza la sensibilidad e interpretabilidad con Grad-CAM.</p>
+            <p class="project-stack">TensorFlow · Keras · Inception-v3 · Grad-CAM</p>
+          </div>
+        </li>
+        <li class="project-item">
+          <figure class="project-img">
+            <img src="img/project-endes.svg" alt="Mapa esquemático del Perú por región natural con escala de color y barras de prevalencia con intervalos de confianza" loading="lazy">
+          </figure>
+          <div class="project-content">
+            <p class="project-category">Estadística · Salud Pública</p>
+            <h3 class="project-title"><a class="project-link" href="https://github.com/diegoarz02/deteccion-depresion-endes" target="_blank" rel="noopener">Depresión en el Perú · Encuesta Nacional (ENDES)</a></h3>
+            <p class="project-desc">Modelamiento epidemiológico de la depresión en la población peruana de 15 años a más con la ENDES 2025, respetando el diseño muestral complejo (ponderadores, estratos y conglomerados). Incluye un boletín de 15 secciones, un explorador interactivo y réplica de las estimaciones en R.</p>
+            <p class="project-stack">Python · R · Diseño Muestral · Regresión Logística · FastAPI</p>
+            <a class="project-demo" href="https://depresion-endes.onrender.com" target="_blank" rel="noopener" aria-label="Demo de Depresión en el Perú, explorador interactivo">Demo</a>
+          </div>
+        </li>
+      </ul>
+
+      <h3 class="h3 other-title">Otros proyectos</h3>
+      <ul class="other-list">
+        <li class="other-item">
+          <a href="https://proyecto-redes-neuronales.onrender.com/" target="_blank" rel="noopener">Hub Interactivo Deep Learning · MLP vs CNN vs RNN</a>
+          <span>API en FastAPI que sirve modelos profundos sobre Fashion-MNIST, con lienzo web de inferencia en tiempo real.</span>
+        </li>
+        <li class="other-item">
+          <a href="https://github.com/diegoarz02/GCI-Final-Telecom-Churn" target="_blank" rel="noopener">Retención de Clientes Telecom · GCI Tokyo</a>
+          <span>Proyecto final del programa GCI del Matsuo-Iwasawa Lab (University of Tokyo): EDA, XGBoost, SHAP y un modelo de ROI transparente; en el decil de mayor riesgo, ~79% de los clientes abandona realmente.</span>
         </li>
       </ul>
     </article>
