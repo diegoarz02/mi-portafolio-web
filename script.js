@@ -2,7 +2,7 @@
    CONFIG
    ========================================== */
 const GITHUB_USER = 'diegoarz02';
-const TYPEWRITER  = ['Estadístico', 'Data Scientist', 'ML Engineer', 'AI Engineer', 'MLOps', 'Analytics Translator'];
+const TYPEWRITER  = ['Data Scientist', 'Machine Learning Engineer', 'AI Engineer', 'MLOps'];
 
 /* ==========================================
    SIDEBAR TOGGLE
