@@ -483,7 +483,7 @@ article.active {
    ========================================== */
 .skills-title { color: var(--white-2); margin-bottom: 20px; }
 
-.skills-section { margin-bottom: 22px; }
+.skill-group { margin-bottom: 22px; }
 
 .skills-group-title {
   font-size: var(--fs-8);
@@ -495,23 +495,23 @@ article.active {
   opacity: 0.85;
 }
 
-.skills-list { display: flex; flex-direction: column; gap: 12px; }
+.skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
 
-.skills-item .title-wrapper { justify-content: space-between; margin-bottom: 6px; }
-.skills-item .title-wrapper data { font-size: var(--fs-8); color: var(--light-gray-70); }
-
-.skill-progress-bg {
+.skill-tags li {
+  font-size: var(--fs-7);
+  font-weight: 500;
+  color: var(--light-gray);
   background: var(--onyx);
-  border-radius: 10px;
-  height: 6px;
-  overflow: hidden;
+  border: 1px solid var(--jet);
+  border-radius: 8px;
+  padding: 5px 12px;
+  transition: var(--tr);
 }
 
-.skill-progress-fill {
-  height: 100%;
-  background: linear-gradient(90deg, var(--indigo), var(--gold));
-  border-radius: 10px;
-  transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+.skill-tags li:hover {
+  color: var(--accent-light);
+  background: var(--accent-dim);
+  border-color: var(--accent);
 }
 
 /* ==========================================

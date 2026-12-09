@@ -33,7 +33,6 @@ $navLinks.forEach(btn => {
     $articles.forEach(art => {
       const isTarget = art.dataset.page === target;
       art.classList.toggle('active', isTarget);
-      if (isTarget && target === 'resume') triggerSkillBars(art);
     });
 
     // scroll to top of content on mobile
@@ -59,26 +58,6 @@ $navLinks.forEach(btn => {
   }
   setTimeout(tick, 800);
 })();
-
-/* ==========================================
-   SKILL BARS
-   ========================================== */
-function triggerSkillBars(container) {
-  container.querySelectorAll('.skill-progress-fill').forEach(bar => {
-    requestAnimationFrame(() => { bar.style.width = bar.dataset.pct + '%'; });
-  });
-}
-
-// Trigger if resume tab visible on load
-const resumeArticle = document.querySelector('[data-page="resume"]');
-if (resumeArticle) {
-  const obs = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) { triggerSkillBars(e.target); obs.unobserve(e.target); }
-    });
-  }, { threshold: 0.1 });
-  obs.observe(resumeArticle);
-}
 
 /* ==========================================
    GITHUB REPOS
